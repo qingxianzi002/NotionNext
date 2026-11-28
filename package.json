@@ -7,9 +7,6 @@
   "engines": {
     "node": ">=22 <25"
   },
-  "overrides": {
-    "@napi-rs/canvas": "-"
-  }
   "repository": {
     "type": "git",
     "url": "https://github.com/notionnext-org/NotionNext.git"
