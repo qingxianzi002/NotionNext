@@ -157,5 +157,10 @@
   "bugs": {
     "url": "https://github.com/notionnext-org/NotionNext/issues",
     "email": "tlyong1992@hotmail.com"
+  },
+  {
+  "overrides": {
+    "@napi-rs/canvas": "-"
   }
+}
 }
